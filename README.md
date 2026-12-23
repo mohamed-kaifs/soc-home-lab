@@ -75,7 +75,7 @@ index=* sourcetype="XmlWinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ## Screenshots
 
-Screenshots to be added — including the lab topology, Sysmon/Splunk configuration, and Splunk detection results.
+![Splunk 3723 events](screenshots/01-splunk-3723-events.png)<br>*Splunk — 3,723 events*<br><br>![Kali Meterpreter session](screenshots/02-kali-meterpreter-session.png)<br>*Kali — Meterpreter session*<br><br>![Splunk inputs Sysmon](screenshots/03-splunk-inputs-sysmon.png)<br>*Splunk inputs — Sysmon*<br><br>![Payload hosting](screenshots/04-payload-hosting.png)<br>*Payload hosting*<br><br>![Splunk endpoint index](screenshots/05-splunk-endpoint-index.png)<br>*Splunk — endpoint index*
 
 ## Author
 
